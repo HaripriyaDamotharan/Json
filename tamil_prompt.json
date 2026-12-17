@@ -1,0 +1,41 @@
+{
+  "subject": "A small ensemble of Tamil temple performers in the Chola period, led by one expressive dancer and accompanied by traditional musicians. The performers are the clear focal point, with a few respectfully observing visitors in the background.",
+  "camera": {
+    "shot": "wide shot",
+    "lens": "35mm",
+    "angle": "eye-level three-quarter view from the edge of the temple courtyard, composed to show the lead performer, accompanying musicians, and the monumental temple architecture without distorting its proportions"
+  },
+  "action": "Capture a single, believable moment from a temple dance-drama: the lead dancer holds a poised expressive hand gesture while shifting into the next movement, and the musicians perform beside them. The scene should feel active but un-staged for the camera; avoid exaggerated poses or a modern stage-show atmosphere.",
+  "setting": {
+    "place": "The outer courtyard and stone colonnade of Rajarajesvaram, the Brihadisvara Temple in Thanjavur, in the Kaveri delta, Tamil Nadu, South India",
+    "era": "11th-century Chola period, during the reign of Rajaraja Chola I; a historically informed artistic reconstruction",
+    "time_of_day": "mid-morning"
+  },
+  "cultural_context": {
+    "festival": "Inspired by the Chola-period temple festival and performance traditions associated with Rajarajesvaram; portray the occasion as a historically informed reconstruction rather than a documented recreation of one exact event.",
+    "textiles": "Period-informed draped garments: pudavai for women and vetti with uttariyam for men, using natural-looking cotton textures and restrained ceremonial silk accents where appropriate. Avoid modern blouse conventions and contemporary stage-costume styling.",
+    "architecture": "Chola-period Dravida temple architecture: monumental granite vimana, stone courtyard, colonnaded prakara, sculpted stone surfaces, and architectural proportions consistent with the Brihadisvara Temple at Thanjavur.",
+    "arts": "Tamil temple performance, dance, music, stone sculpture, bronze-casting heritage, and mural-painting traditions; details should remain restrained and historically plausible."
+  },
+  "lighting": "Natural sunlight whose warmth, direction, and shadow length follow the specified setting.time_of_day; realistic light across the granite courtyard, subtle reflected light from stone surfaces, and no artificial or modern stage lighting.",
+  "palette": [
+    "granite grey",
+    "aged ochre",
+    "earthy terracotta",
+    "muted indigo",
+    "antique bronze",
+    "natural cotton ivory"
+  ],
+  "style": "Photorealistic, cinematic historical reconstruction with the restraint of documentary photography. Natural human proportions, believable fabric and stone textures, historically grounded Chola-period details, balanced composition, and an authentic lived-in atmosphere rather than fantasy spectacle.",
+  "aspect_ratio": "16:9",
+  "avoid": [
+    "Chettinad mansions, Athangudi tiles, or architecture from a later period",
+    "modern clothing, contemporary sari blouse designs, modern Bharatanatyam stage costumes, or modern dance-stage styling",
+    "fantasy crowns, exaggerated jewellery, theatrical fantasy props, or generic royal-pageant clichés",
+    "North Indian temple forms or architectural mashups",
+    "later-period oversized entrance gopurams that do not match the Brihadisvara Temple setting",
+    "electric lights, microphones, speakers, plastic objects, vehicles, modern signage, or contemporary festival decorations",
+    "invented or garbled inscriptions, captions, logos, watermarks, or borders",
+    "overcrowding, exaggerated gestures, distorted hands, extra fingers, unnatural anatomy, or wax-like faces"
+  ]
+}
